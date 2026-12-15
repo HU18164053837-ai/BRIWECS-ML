@@ -6,4 +6,6 @@ External audit-only dataset: Holst, Niels, Data from 56 fungicide trials in whea
 
 Third-party code: BRIWECS_Data_Publication and Scientific_Data_Analyis are acquired at recorded fixed commits. Their original MIT notices and stated copyright holder are retained under third_party_licences; source trees are not bundled. Those notices are limited to those repositories and do not assign a licence to original reanalysis code or replace scientific-data attribution.
 
-Original reanalysis code: copyright (c) 2026 Yi Hu. MIT applies only to the 41 files in MIT_CODE_SCOPE.csv after explicit rights-holder confirmation. See LICENSE and LICENSING.md. No data, third-party code or unlisted materials are relicensed. This repository is publicly accessible; licensing does not imply full model retraining. No version-archive DOI is asserted.
+Original reanalysis code: copyright (c) 2026 Yi Hu. MIT applies only to the 51 files in MIT_CODE_SCOPE.csv after explicit rights-holder confirmation. See LICENSE and LICENSING.md. No data, third-party code or unlisted materials are relicensed. This repository is publicly accessible; licensing does not imply full model retraining. No version-archive DOI is asserted.
+
+WSU EXP162 source: https://striperust.wsu.edu/nursery-data/. No WSU plot records or predictions are distributed in JPDP/. Dependency licences remain with their respective projects.

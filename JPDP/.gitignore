@@ -1,0 +1,4 @@
+data/*.csv
+results/
+figures/
+catboost_info/

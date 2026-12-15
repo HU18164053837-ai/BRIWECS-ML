@@ -266,3 +266,18 @@ tools/prepare_sources.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; exp
 tools/validate_frozen.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
 validation_report.json,Configuration/documentation/provenance; rights according to originating file,Source notices retained; original contributions pending author decision
 FILE_OWNERSHIP.csv,Repository ownership classification,Original documentation; author decision pending
+JPDP/.gitignore,Configuration or documentation,Outside original code MIT grant
+JPDP/data/model_config.json,Configuration or documentation,Outside original code MIT grant
+JPDP/INPUTS.csv,Configuration or documentation,Outside original code MIT grant
+JPDP/README.md,Configuration or documentation,Outside original code MIT grant
+JPDP/requirements.txt,Configuration or documentation,Outside original code MIT grant
+JPDP/run_all.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/01_audit_and_eda.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/02_frozen_results.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/03_fit_sensitivities.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/04_summarize_sensitivities.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/05_render_figures.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/frozen_analysis.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/inputs.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/refit.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv
+JPDP/scripts/summarize_refits.py,Original reanalysis code; copyright 2026 Yi Hu,MIT; explicitly listed in MIT_CODE_SCOPE.csv

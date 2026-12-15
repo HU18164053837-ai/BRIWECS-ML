@@ -1,6 +1,6 @@
 # Licensing scope
 
-The root LICENSE is the standard MIT License, copyright (c) 2026 Yi Hu. It applies ONLY to the 41 original code files explicitly listed in MIT_CODE_SCOPE.csv. The rights holder confirmed ownership, applicable year, authority over all those files, co-owner consent where relevant and absence of institutional/employer/agreement restrictions on 2026-10-31.
+The root LICENSE is the standard MIT License, copyright (c) 2026 Yi Hu. It applies ONLY to the 51 original code files explicitly listed in MIT_CODE_SCOPE.csv. The initial 41 files were authorised on 2026-10-31. The additional ten original Python files under JPDP/ are included under the same MIT grant by Yi Hu.
 
 All unlisted files are excluded from this original-code MIT grant. In particular, raw BRIWECS data, reconstructed labels, cohorts, OOF predictions, CSV/Parquet result tables, other data-derived products, figures, manuscript text, configurations and external software are not relicensed by the root LICENSE. FILE_OWNERSHIP.csv records separate classifications. Existing data attribution and original licences continue to apply, including the official Figshare version-1 data CC BY 4.0 terms.
 

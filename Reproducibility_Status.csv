@@ -41,5 +41,7 @@ Historical bootstrap intervals and adjusted association fitting,AVAILABLE_NOT_RE
 Full Figure 1–4 rendering and export,AVAILABLE_NOT_RERUN,Genuine scripts/configs and frozen inputs or fixed acquisition targets retained; not executed in this stage
 Fresh sequential end-to-end source-to-model reproduction,AVAILABLE_NOT_RERUN,Genuine scripts/configs and frozen inputs or fixed acquisition targets retained; not executed in this stage
 New clean environment installation and cross-platform certification,AVAILABLE_NOT_RERUN,Requirements and source supplied; no fresh installation or other-platform execution attempted
-Author rights-holder decision on original-code licence,BLOCKED,Not certified or requires author confirmation/explicit release authority; no blocker affects frozen numerical replay
-Public code release and journal submission,BLOCKED,Not certified or requires author confirmation/explicit release authority; no blocker affects frozen numerical replay
+Original code licensing,VERIFIED,See MIT_CODE_SCOPE.csv and LICENSING.md
+JPDP local pairing gate,VERIFIED,92 comparisons with matching local inputs
+JPDP standalone public replay,BLOCKED,Five input CSVs excluded from public distribution
+JPDP sensitivity refitting,AVAILABLE_NOT_RERUN,Local inputs and scripts available but no refit in this release

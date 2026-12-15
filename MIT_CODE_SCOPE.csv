@@ -40,3 +40,13 @@ tools/acquire_figshare_v1.py,Yi Hu,2026,MIT
 tools/create_output_directories.py,Yi Hu,2026,MIT
 tools/prepare_sources.py,Yi Hu,2026,MIT
 tools/validate_frozen.py,Yi Hu,2026,MIT
+JPDP/run_all.py,Yi Hu,2026,MIT
+JPDP/scripts/01_audit_and_eda.py,Yi Hu,2026,MIT
+JPDP/scripts/02_frozen_results.py,Yi Hu,2026,MIT
+JPDP/scripts/03_fit_sensitivities.py,Yi Hu,2026,MIT
+JPDP/scripts/04_summarize_sensitivities.py,Yi Hu,2026,MIT
+JPDP/scripts/05_render_figures.py,Yi Hu,2026,MIT
+JPDP/scripts/frozen_analysis.py,Yi Hu,2026,MIT
+JPDP/scripts/inputs.py,Yi Hu,2026,MIT
+JPDP/scripts/refit.py,Yi Hu,2026,MIT
+JPDP/scripts/summarize_refits.py,Yi Hu,2026,MIT
