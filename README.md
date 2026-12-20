@@ -1,8 +1,15 @@
-# BRIWECS-ML: Stripe-rust information and winter wheat yield estimation
+# BRIWECS-ML: Cross-environment transfer, calibration drift, and standardization in winter wheat yield models
 
 ## Current analysis
 
-[JPDP analysis code and input requirements](JPDP/) accompany *Context-dependent value of stripe rust assessments for winter wheat yield estimation across field trials*. This is a code release. The five processed CSV inputs are not distributed here. The older frozen_SI directory belongs to the earlier German analysis.
+This repository provides the reproducible analysis code, plotting scripts, and machine-readable summary outputs accompanying the manuscript:
+
+> **Cross-environment transfer, calibration drift, and leakage-free standardization of biotic-stress predictors in winter wheat yield models**
+
+* **Extended four-model, weather, and standardization workflow ([`RouteB/`](RouteB/))**: Contains scripts for the four-model comparisons (Ridge, LMM, RandomForest, CatBoost), NASA POWER weather diagnostics and weather-augmented baselines, leakage-free within-trial standardization (`within_z` and `within_rank`), figure generation, site-coordinate audit, and independent summary verification.
+* **Baseline two-model workflow and aggregate summaries ([`JPDP/`](JPDP/))**: Contains the earlier paired Ridge and CatBoost baseline scripts, centred-target and nested-tuning analyses, and standalone summary verification checks.
+
+Third-party raw field tables (BRIWECS Figshare v1 and WSU EXP162) and plot-level prediction files are not redistributed here; official source acquisition instructions are listed below.
 
 ## Earlier German analysis
 
