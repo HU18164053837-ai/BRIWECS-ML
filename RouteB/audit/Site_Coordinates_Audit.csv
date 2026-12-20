@@ -1,0 +1,8 @@
+﻿Location,Long,Lat,source,level,evidence
+KIE,9.98041391,54.3156846,raw/figshare/extracted/Briwecs_data/metadata/BRIWECS_location_coordinates.csv,site,"Figshare 27910269.v1, Long and Lat"
+GGE,8.5013496,49.9408858,raw/figshare/extracted/Briwecs_data/metadata/BRIWECS_location_coordinates.csv,site,"Figshare 27910269.v1, Long and Lat"
+KAL,6.9942357,50.6131046,raw/figshare/extracted/Briwecs_data/metadata/BRIWECS_location_coordinates.csv,site,"Figshare 27910269.v1, Long and Lat"
+QLB,11.145669,51.769213,raw/figshare/extracted/Briwecs_data/metadata/BRIWECS_location_coordinates.csv,site,"Figshare 27910269.v1, Long and Lat"
+HAN,9.81810808,52.2438183,raw/figshare/extracted/Briwecs_data/metadata/BRIWECS_location_coordinates.csv,site,"Figshare 27910269.v1, Long and Lat"
+RHH,8.875599,50.760497,raw/figshare/extracted/Briwecs_data/metadata/BRIWECS_location_coordinates.csv,site,"Figshare 27910269.v1, Long and Lat"
+PCFS,-117.19980555555556,46.76005555555555,https://www.sciencedirect.com/science/article/abs/pii/S0168169923000972,"farm reference only, not EXP162 plot GPS","46°45′36.2″ N 117°11′59.3″ W, 2021 wheat trial. EXP162 LOC04 PCFS confirmed in Data sheet: 23162_WWYL_RPT.xlsx 25162_WWYL_RPT.xlsx 26162_WWYL_RPT.xlsx 24162_WWYL_RPT.xlsx https://striperust.wsu.edu/nursery-data/"
